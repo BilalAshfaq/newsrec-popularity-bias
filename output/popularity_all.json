@@ -1,0 +1,12 @@
+{
+  "saved_at": "2026-04-20T20:18:04.203431",
+  "results": {
+    "Most Popular": 81.96075097275083,
+    "Session Co-occurrence": 80.68327530564584,
+    "Debiased Co-occurrence": 77.38841802217978,
+    "Adaptive Co-occurrence": 77.06206057467327,
+    "SASRec": 37.50243814466843,
+    "Debiased SASRec": 37.50159879646195,
+    "Hybrid Cooc + SASRec": 35.15772713198308
+  }
+}

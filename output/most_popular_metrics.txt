@@ -1,0 +1,6 @@
+Model: most_popular
+Saved at: 2026-04-20T19:44:37.011906
+
+MRR@10: 0.265343
+Recall@10: 0.635835
+nDCG@10: 0.352478

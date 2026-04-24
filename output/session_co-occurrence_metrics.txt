@@ -1,0 +1,6 @@
+Model: session_co-occurrence
+Saved at: 2026-04-20T19:44:37.014928
+
+MRR@10: 0.269761
+Recall@10: 0.638754
+nDCG@10: 0.356588

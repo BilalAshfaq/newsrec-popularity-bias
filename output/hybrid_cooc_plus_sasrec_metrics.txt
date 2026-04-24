@@ -1,0 +1,6 @@
+Model: hybrid_cooc_plus_sasrec
+Saved at: 2026-04-20T19:44:37.025850
+
+MRR@10: 0.240549
+Recall@10: 0.607525
+nDCG@10: 0.326482

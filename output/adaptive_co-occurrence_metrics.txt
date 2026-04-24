@@ -1,0 +1,6 @@
+Model: adaptive_co-occurrence
+Saved at: 2026-04-20T19:44:37.019543
+
+MRR@10: 0.258236
+Recall@10: 0.611443
+nDCG@10: 0.341200
